@@ -1,0 +1,1 @@
+var e={seconds:6.4,in:.4,held:.5,out:.86,peepsEvery:4,peeps:.06},t=t=>t%e.peepsEvery===e.peepsEvery-1;export{t as n,e as t};

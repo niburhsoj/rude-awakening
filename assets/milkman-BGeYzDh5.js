@@ -1,0 +1,1 @@
+import{p as e}from"./render-C5gFhGLW.js";var t=e({wears:{skin:[`#f6c3a2`]},spotted:0});export{t as default};

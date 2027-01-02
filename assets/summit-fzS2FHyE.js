@@ -1,0 +1,5 @@
+import{Ct as e,G as t,Q as n}from"./index-B-p97MAE.js";var r=5,[i,a,o]=t,s={style:`yodel`,tonic:7,chords:`G | D7 | G | D7`},c={style:`yodel`,tonic:7,melody:`D5l G5s D5l B4s D5h | C5l F#5s C5l A4s C5h | A4l C5s F#5l E5s D5q C5q | B4q D5l B4s G4q -q |
+    D5l G5s D5l B4s D5h | E5l G5s E5l C5s E5h | D5l F#5s A5l F#5s E5q C5q | B4l D5s G5q G4q -q`,chords:`G | D7 | D7 | G | G | C | D7 | G`,tenor:`B4h -l D4s G4l B4s | A4h -l D4s F#4l A4s | F#4h A4h | G4h D4l G4s B4q |
+    B4h -l D4s G4l B4s | C5h -l E4s G4l C5s | F#4h A4h | G4q B4q D4q -q`},l={style:`yodel`,tonic:0,melody:`G4l C5s E5l G5s E5h | G4l B4s D5l G5s D5h | A4l D5s F#5l A5s F#5h | G5q D5l B4s G4h |
+    E5h C5l E5s G5q | D5h B4l D5s G5q | C#5l E5s G5l E5s C#5q A4q | D5l F#5s A5l F#5s D5q C5q`,chords:`C | G/B | D7 | G | C | G/B | A7 | D7`,tenor:`-h G4l C5s E5q | -h G4l B4s D5q | -h F#4l A4s D5q | B4h G4l B4s D5q |
+    G4h E4h | G4h D4h | E4h G4h | F#4h A4h`},u=e=>({style:`yodel`,tonic:r,semitones:2,...e}),d=n(e.summit.bpm,[s,c,u(i),u(a),{...u(o),stuck:!0},s,l,c],1);export{d as default};

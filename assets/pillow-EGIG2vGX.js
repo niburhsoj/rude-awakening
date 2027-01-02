@@ -1,0 +1,1 @@
+import{p as e}from"./render-C5gFhGLW.js";var t=e({footprint:.34,spotted:.7,armour:{part:`pillow`,goes:`burst`},on(e,t,n,r){n.type===`hit`&&n.on===`pillow`&&r.feathers([n.x,1.2,n.z],2,.8),n.type===`defeated`&&e.has(`pillow`)&&n.how!==`swallowed`&&r.feathers([n.x,1,n.z],5)}});export{t as default};

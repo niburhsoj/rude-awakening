@@ -1,0 +1,1 @@
+import{p as e}from"./render-C5gFhGLW.js";var t=e({footprint:.38,spotted:0,wears:{cloth:[[`#f3d3dc`,`#c0607c`],[`#d3dcf3`,`#5f78b8`],[`#dcebd6`,`#639a62`],[`#f4e6c8`,`#bd8a3e`]]},gait:{swing:.3,roll:.7},armour:{part:`pot`,goes:`falls`,dents:`dents`,dentsBelow:.6},loose:[`cucumber`],on(e,t,n,r){n.type===`hit`&&n.on===`pot`&&r.sparks([n.x-.1,1.25,n.z],3)}});export{t as default};

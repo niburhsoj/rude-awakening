@@ -1,0 +1,1 @@
+function e(e,t){return{update(){let n=e.puppet(`casserole`)?.place(t.x,t.y,t.z,t.yaw??.3);n&&(n.size(t.size??1),n.rz=t.tilt??0)}}}export{e as t};

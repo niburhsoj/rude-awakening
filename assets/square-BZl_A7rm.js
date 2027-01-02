@@ -1,0 +1,7 @@
+import{Ct as e,G as t,Q as n,W as r}from"./index-B-p97MAE.js";var i=5,[a,o]=t,s={style:`oompah`,tonic:i,chords:`F | C7 | F | C7`},c={style:`oompah`,tonic:i,chords:`C7 | C7 | C7 | F7`,tenor:`-w | -q C4l D4s E4q -q | -q E4l F4s G4q -q | A4h Eb4h`},l={style:`oompah`,tonic:10,melody:`F5q E5l Eb5s D5q Bb4q | D5q C#5l C5s B4q G4q | G4l A4s Bb4q C5l D5s E5q | Eb5q C5q A4q -q |
+    F5q E5l Eb5s D5q Bb4q | D5q C#5l C5s B4q G4q | G4l A4s Bb4l C5s D5l C5s A4q | Bb4h -l F5s! -q |
+    G5d Eb5q | ~G5d E5q | F5l G5s F5l D5s Bb4q D5q | F5q D5q B4h |
+    E5l F5s E5l D5s C5q G4q | Eb5q C5l D5s Eb5q F5q | D5l F5s D5l Bb4s G4q A4q | Bb4d -q`,chords:`Bb | G7 | C7 | F7 | Bb | G7 | C7 F7 | Bb | Eb | Edim | Bb/F | G7 | C7 | F7 | Bb/F F7 | Bb`,tenor:`D4h F4h | F4q E4l Eb4s D4h | E4h G4h | A4h -l F4s G4l A4s |
+    D4h F4h | F4q E4l Eb4s D4h | E4h C4h | D4h -q D4l F4s |
+    Bb4h G4l Ab4s G4q | Bb4h G4l A4s Bb4q | D4h F4h | G4h F4l E4s D4q |
+    C4h E4h | A4h C5l Bb4s A4q | Bb4h Eb4h | D4q F4l D4s Bb3q -q`},u={style:`oompah`,tonic:i,chords:`Gm | C7 | F/A Bbm | C7`,melody:`D5h Bb4h | E5h C5h | F5l E5s Eb5l D5s Db5h | C5h -h`,tenor:`G4h D4h | G4h E4h | A4h F4h | E4q C4l D4s E4q -q`},d=e=>({style:`oompah`,tonic:i,...e}),f=n(e.square.bpm,[s,d(a),d(o),{...d(r),stuck:!0},c,l,{...d(a),semitones:5},{...d(o),semitones:5},u],1,0);export{f as default};

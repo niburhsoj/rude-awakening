@@ -1,0 +1,1 @@
+import{p as e}from"./render-C5gFhGLW.js";var t=e({oneOf:[`cap`,`cap`,`cap`,`mask`,``],loose:[`teddy`]});export{t as default};
